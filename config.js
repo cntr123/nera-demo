@@ -269,7 +269,7 @@ window.SITE = {
     about: {
       files: { 560: "assets/images/studio-560.webp", 1000: "assets/images/studio-1000.webp" },
       ratio: [560, 840], position: "40% 50%",
-      alt: { az: "İşıqlı salonda usta qonağın saçını düzəldir", ru: "Мастер укладывает волосы гостье в светлом салоне", en: "Stylist drying a guest's hair in a bright salon" }
+      alt: { az: "İşıqlı salonda usta müştərinin saçını düzəldir", ru: "Мастер укладывает волосы гостье в светлом салоне", en: "Stylist drying a guest's hair in a bright salon" }
     },
     approach: {
       files: { 560: "assets/images/interior-560.webp", 1200: "assets/images/interior-1200.webp" },
@@ -319,7 +319,7 @@ window.SITE = {
     hero: {                                 // ◆ REPLACE if the client has their own slogan
       title: { az: "Gözəllik tələsmir", ru: "Красота не терпит спешки", en: "Beauty, unhurried" },
       text:  {
-        az: "Saç, manikür, qaş və üz qulluğu bir ünvanda. Hər qonaq üçün xüsusi vaxt ayırırıq.",
+        az: "Saç, manikür, qaş və üz qulluğu bir ünvanda. Hər müştəriyə ayrıca vaxt ayırırıq.",
         ru: "Волосы, маникюр, брови и уход за лицом по одному адресу. Каждому гостю мы отводим отдельное время.",
         en: "Hair, nails, brows and skincare at one address. Every guest has time set aside just for them."
       },
@@ -327,14 +327,14 @@ window.SITE = {
     },
 
     about: {                                // ◆ REPLACE with the client's own story
-      title: { az: "Az qonaq, çox diqqət", ru: "Меньше гостей, больше внимания", en: "Fewer guests, more attention" },
+      title: { az: "Hər kəsə ayrıca diqqət", ru: "Меньше гостей, больше внимания", en: "Fewer guests, more attention" },
       lead: {
         az: "{name} Bakıda kiçik gözəllik studiyasıdır. Əvvəlcə sizi dinləyirik, sonra saçınıza, dərinizə və həyat ritminizə uyğun olanı təklif edirik.",
         ru: "{name} — небольшая студия красоты в Баку. Сначала мы слушаем вас, а потом предлагаем то, что подойдёт вашим волосам, коже и ритму жизни.",
         en: "{name} is a small beauty studio in Baku. We listen first, then suggest what suits your hair, your skin and the way you live."
       },
       text: {
-        az: "Qiymətlər açıqdır, vaxt dəqiqdir. Hansısa prosedur sizə lazım deyilsə, bunu da açıq deyirik.",
+        az: "Qiymətlərimiz açıqdır, vaxta da əməl edirik. Hansısa prosedur sizə lazım deyilsə, onu da açıq deyirik.",
         ru: "Цены открыты, время назначено точно. А если процедура вам не нужна, мы так и скажем.",
         en: "Prices are open and appointments run on time. If you don't need a treatment, we will tell you so."
       }
@@ -343,7 +343,7 @@ window.SITE = {
     services: {
       title: { az: "Xidmətlər və qiymətlər", ru: "Услуги и цены", en: "Services and prices" },
       note: {
-        az: "Yekun qiymət saçın uzunluğundan və işin həcmindən asılıdır. Onu başlamazdan əvvəl deyirik.",
+        az: "Yekun qiymət saçın uzunluğundan və işin həcmindən asılıdır. Onu işə başlamazdan əvvəl deyirik.",
         ru: "Итоговая цена зависит от длины волос и объёма работы. Мы называем её до начала.",
         en: "The final price depends on hair length and the work involved. We confirm it before we start."
       },
@@ -366,8 +366,8 @@ window.SITE = {
           text:  { az: "Nə edəcəyimizi, nə qədər çəkəcəyini və yekun qiyməti əvvəlcədən bilirsiniz.", ru: "Вы заранее знаете, что мы сделаем, сколько это займёт и сколько будет стоить.", en: "You know what we will do, how long it takes and the final price." } },
         { when:  { az: "Proses zamanı", ru: "Во время работы", en: "During the visit" },
           title: { az: "Tələsmirik", ru: "Не торопимся", en: "We take our time" },
-          text:  { az: "Usta eyni vaxtda yalnız bir qonaqla işləyir. İstəsəniz danışırıq, istəsəniz susuruq.", ru: "Мастер работает только с одним гостем. Хотите — поговорим, хотите — помолчим.", en: "Your specialist works with one guest at a time. Talk if you like, or enjoy the quiet." } },
-        { when:  { az: "Görüşdən sonra", ru: "После визита", en: "Afterwards" },
+          text:  { az: "Usta eyni vaxtda yalnız bir müştəri ilə işləyir. İstəsəniz, söhbət edirik, istəsəniz, sakitcə dincəlirsiniz.", ru: "Мастер работает только с одним гостем. Хотите — поговорим, хотите — помолчим.", en: "Your specialist works with one guest at a time. Talk if you like, or enjoy the quiet." } },
+        { when:  { az: "Xidmətdən sonra", ru: "После визита", en: "Afterwards" },
           title: { az: "Yol göstəririk", ru: "Подсказываем", en: "We guide you" },
           text:  { az: "Nəticəni evdə necə qorumağı və nə vaxt yenidən gəlməyi izah edirik.", ru: "Объясняем, как сохранить результат дома и когда прийти снова.", en: "We explain how to keep the result at home and when to come back." } }
       ]
@@ -376,7 +376,7 @@ window.SITE = {
     gallery: {
       title: { az: "Toxunuş, rəng, işıq", ru: "Фактура, цвет, свет", en: "Texture, colour, light" },
       demoNote: {
-        az: "Demo üçün stok fotolardan istifadə olunub. Burada salonun öz işləri yerləşdiriləcək.",
+        az: "Bunlar nümunə üçün stok fotolardır. Burada salonun öz işləri olacaq.",
         ru: "В демо использованы стоковые фото. Здесь будут работы вашего салона.",
         en: "Stock photos are used in this demo. A salon's own work goes here."
       },
@@ -420,7 +420,7 @@ window.SITE = {
         en: "Fill in the form and WhatsApp opens with your message ready. Send it, and we will check our calendar and reply."
       },
       notice: {
-        az: "Bu, hələ təsdiqlənmiş qəbul deyil. Vaxtınız studiya cavab verəndən sonra dəqiqləşir.",
+        az: "Bu, hələ təsdiqlənmiş qəbul deyil. Studiya cavab yazandan sonra vaxtınız təsdiqlənir.",
         ru: "Это ещё не подтверждённая запись. Время закрепляется после ответа студии.",
         en: "This is not a confirmed appointment yet. Your time is set once the studio replies."
       },
@@ -468,7 +468,7 @@ window.SITE = {
       date:     { az: "Tarix", ru: "Дата", en: "Date" },
       time:     { az: "Saat", ru: "Время", en: "Time" },
       note:     { az: "Qeyd", ru: "Комментарий", en: "Note" },
-      closing:  { az: "Bu vaxtın uyğun olub-olmadığını bildirin, zəhmət olmasa.", ru: "Подскажите, пожалуйста, свободно ли это время.", en: "Please let me know if this time is available." }
+      closing:  { az: "Zəhmət olmasa, bu vaxtın boş olub-olmadığını yazın.", ru: "Подскажите, пожалуйста, свободно ли это время.", en: "Please let me know if this time is available." }
     },
 
     demo: {
@@ -486,7 +486,7 @@ window.SITE = {
       pages:  { az: "Səhifə", ru: "Разделы", en: "Explore" },
       rights: { az: "Bütün hüquqlar qorunur.", ru: "Все права защищены.", en: "All rights reserved." },
       demoNote: {
-        az: "Nümayiş saytı. Studiya, ünvan və qiymətlər uydurmadır.",
+        az: "Bu, nümunə saytdır. Studiya, ünvan və qiymətlər real deyil.",
         ru: "Демонстрационный сайт. Студия, адрес и цены вымышлены.",
         en: "Demonstration site. The studio, address and prices are fictional."
       }
