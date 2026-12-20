@@ -1,6 +1,6 @@
 /* ==========================================================================
    Design system
-   Headlines: Noto Serif Display (light). Interface and text: Golos Text.
+   Headlines: Noto Serif Display (light). Interface and text: Onest.
    Both cover Azerbaijani (ə ğ ı ş) and Cyrillic, so all three languages match.
    Colours are overridden by config.js > theme. Written mobile-first;
    larger layouts start at 600, 900 and 1000 px.
@@ -20,7 +20,7 @@
   --on-dark: color-mix(in srgb, var(--ivory) 78%, var(--umber));
 
   --serif: "Noto Serif Display", "Playfair Display", Georgia, serif;
-  --sans: "Golos Text", "Segoe UI", system-ui, sans-serif;
+  --sans: "Onest", "Segoe UI", system-ui, sans-serif;
 
   --gutter: clamp(1.25rem, 5vw, 5rem);
   --section: clamp(4.5rem, 10vw, 9rem);
